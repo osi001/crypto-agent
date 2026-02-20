@@ -1,0 +1,7 @@
+anthropic
+tweepy
+python-dotenv
+requests
+apscheduler
+ntscraper
+rich

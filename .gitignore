@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+data/
+*.db
+chrome_profile/
+agent_chrome_profile/
+logs/
